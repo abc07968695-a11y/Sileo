@@ -291,11 +291,121 @@ Description: 彩云天气纯净首页ui 双指长按 如果有bug或者用不了
 Name: 彩云UI设计
 
 Package: com.noads.tweka
+Version: 1.3.8
+Architecture: iphoneos-arm64
+Maintainer: 半生年华
+Filename: debs/com.noads.tweka_1.3.8_iphoneos-arm64.deb
+Size: 3384196
+Section: Tweaks
+Description: 去除广告。
+Name: NoAdsX
+
+Package: com.noads.tweka
+Version: 1.3.8
+Architecture: iphoneos-arm64e
+Maintainer: 半生年华
+Filename: debs/com.noads.tweka_1.3.8_iphoneos-arm64e.deb
+Size: 3383422
+Section: Tweaks
+Description: 去除广告。
+Name: NoAdsX
+
+Package: com.local.cleandrawer
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: 半生年华
+Filename: debs/com.local.cleandrawer_1.2_iphoneos-arm64.deb
+Size: 131012
+Section: Tweaks
+Description: 丝滑的APP启动器
+Name: CleanDrawer
+
+Package: com.local.cleandrawer
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: 半生年华
+Filename: debs/com.local.cleandrawer_1.2_iphoneos-arm64e.deb
+Size: 133392
+Section: Tweaks
+Description: 丝滑的APP启动器
+Name: CleanDrawer
+
+Package: com.notifydynamicx.tweak
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: 半生年华
+Filename: debs/com.notifydynamicx.tweak_1.2_iphoneos-arm64.deb
+Size: 118758
+Section: Tweaks
+Description: 通知上岛
+Name: Notify DynamicX
+
+Package: com.notifydynamicx.tweak
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: 半生年华
+Filename: debs/com.notifydynamicx.tweak_1.2_iphoneos-arm64e.deb
+Size: 121132
+Section: Tweaks
+Description: 通知上岛
+Name: Notify DynamicX
+
+Package: com.local.ios27statusbar
+Version: 1.3
+Architecture: iphoneos-arm64
+Maintainer: 半生年华&yaowell&Benja Guo
+Filename: debs/com.local.ios27statusbar_1.3_iphoneos-arm64.deb
+Size: 17612
+Section: Tweaks
+Description: 模仿27系统状态栏 信号与Wi-Fi素材来源：Benja Guo  电池源码感谢yaowell提供
+Name: iOS27状态栏
+
+Package: com.local.ios27statusbar
+Version: 1.3.1
+Architecture: iphoneos-arm64e
+Maintainer: 半生年华&yaowell&Benja Guo
+Filename: debs/com.local.ios27statusbar_1.3.1_iphoneos-arm64e.deb
+Size: 18980
+Section: Tweaks
+Description: 模仿27系统状态栏（兼容 Single VPN Wi-Fi 变色） 信号与Wi-Fi素材来源：Benja Guo  电池源码感谢yaowell提供
+Name: iOS27状态栏
+
+Package: com.notiflyx.tweak
 Version: 1.1
 Architecture: iphoneos-arm64
 Maintainer: 半生年华
-Filename: debs/com.noads.tweka_1.1_iphoneos-arm64.deb
-Size: 200314
+Filename: debs/com.notiflyx.tweak_1.1_iphoneos-arm64.deb
+Size: 52910
 Section: Tweaks
-Description: 去除广告。交流群：1106363887
-Name: NoAds
+Description: 横屏弹幕通知
+Name: NotiflyX
+
+Package: com.notiflyx.tweak
+Version: 1.1
+Architecture: iphoneos-arm64e
+Maintainer: 半生年华
+Filename: debs/com.notiflyx.tweak_1.1_iphoneos-arm64e.deb
+Size: 52864
+Section: Tweaks
+Description: 横屏弹幕通知
+Name: NotiflyX
+
+Package: com.quickvox.tweak
+Version: 1.1
+Architecture: iphoneos-arm64
+Maintainer: 半生年华
+Filename: debs/com.quickvox.tweak_1.1_iphoneos-arm64.deb
+Size: 71808
+Section: Tweaks
+Description: 录个音吧
+Name: QuickVox
+
+Package: com.quickvox.tweak
+Version: 1.1
+Architecture: iphoneos-arm64e
+Maintainer: 半生年华
+Filename: debs/com.quickvox.tweak_1.1_iphoneos-arm64e.deb
+Size: 62240
+Section: Tweaks
+Description: 录个音吧
+Name: QuickVox
