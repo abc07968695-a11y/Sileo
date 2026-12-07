@@ -347,18 +347,6 @@ Section: Tweaks
 Description: 去除广告。
 Name: NoAdsX
 
-Package: com.noads.tweka
-Version: 1.3.8
-Architecture: iphoneos-arm64e
-Maintainer: 半生年华
-Filename: debs/com.noads.tweka_1.3.8_iphoneos-arm64e.deb
-Size: 3383422
-MD5sum: 34ea908e928355343a436f3565cb9521
-SHA256: 1731c902e7f2e615f68c37d69e5604486d50bc64f687280e6e7495bc49be7b6c
-Section: Tweaks
-Description: 去除广告。
-Name: NoAdsX
-
 Package: com.local.cleandrawer
 Version: 1.2
 Architecture: iphoneos-arm64
@@ -367,18 +355,6 @@ Filename: debs/com.local.cleandrawer_1.2_iphoneos-arm64.deb
 Size: 131012
 MD5sum: 2213456f1e6fb6a4f7dbc9f49593c35e
 SHA256: dc22ce9dd264c686637a80bc2b2ff50abbb66ccb4397da4a9ad46bd5a607601a
-Section: Tweaks
-Description: 丝滑的APP启动器
-Name: CleanDrawer
-
-Package: com.local.cleandrawer
-Version: 1.2
-Architecture: iphoneos-arm64e
-Maintainer: 半生年华
-Filename: debs/com.local.cleandrawer_1.2_iphoneos-arm64e.deb
-Size: 133392
-MD5sum: 95aa22b4e70572de158a08a8186859db
-SHA256: b9ce5913aa886935256904cbb1cdd9e08fe3dfec66fa96bc12d762ac058c3d85
 Section: Tweaks
 Description: 丝滑的APP启动器
 Name: CleanDrawer
@@ -395,18 +371,6 @@ Section: Tweaks
 Description: 通知上岛
 Name: Notify DynamicX
 
-Package: com.notifydynamicx.tweak
-Version: 1.2
-Architecture: iphoneos-arm64e
-Maintainer: 半生年华
-Filename: debs/com.notifydynamicx.tweak_1.2_iphoneos-arm64e.deb
-Size: 121132
-MD5sum: d25fc0dc03e53fca948c3159738de000
-SHA256: 91aece86aede1ab7ed9a890351f2ee2173b6eb3850058f5c83905b25e4d75ccc
-Section: Tweaks
-Description: 通知上岛
-Name: Notify DynamicX
-
 Package: com.local.ios27statusbar
 Version: 1.3
 Architecture: iphoneos-arm64
@@ -417,18 +381,6 @@ MD5sum: da670876ba509e7f95f042785f132ab9
 SHA256: 60290582b2389edfec80a8c48490596aa580ae4fccc79be244635eac7723dbd5
 Section: Tweaks
 Description: 模仿27系统状态栏 信号与Wi-Fi素材来源：Benja Guo  电池源码感谢yaowell提供
-Name: iOS27状态栏
-
-Package: com.local.ios27statusbar
-Version: 1.3.1
-Architecture: iphoneos-arm64e
-Maintainer: 半生年华&yaowell&Benja Guo
-Filename: debs/com.local.ios27statusbar_1.3.1_iphoneos-arm64e.deb
-Size: 18980
-MD5sum: 930e9f5676336d4d07b3d0099566e60b
-SHA256: 5a49b2e86add932573710da7dbd4a6c7742066cd0c2be1dead97515a752f73c3
-Section: Tweaks
-Description: 模仿27系统状态栏（兼容 Single VPN Wi-Fi 变色） 信号与Wi-Fi素材来源：Benja Guo  电池源码感谢yaowell提供
 Name: iOS27状态栏
 
 Package: com.notiflyx.tweak
@@ -443,18 +395,6 @@ Section: Tweaks
 Description: 横屏弹幕通知
 Name: NotiflyX
 
-Package: com.notiflyx.tweak
-Version: 1.1
-Architecture: iphoneos-arm64e
-Maintainer: 半生年华
-Filename: debs/com.notiflyx.tweak_1.1_iphoneos-arm64e.deb
-Size: 52864
-MD5sum: 08fe6532a6354966c6baec81cf33f763
-SHA256: 68ce527d0dd8d3138ee6c9ab6e6bd7082f219dbfde616fc7d69cdafe335431d7
-Section: Tweaks
-Description: 横屏弹幕通知
-Name: NotiflyX
-
 Package: com.quickvox.tweak
 Version: 1.1
 Architecture: iphoneos-arm64
@@ -463,18 +403,6 @@ Filename: debs/com.quickvox.tweak_1.1_iphoneos-arm64.deb
 Size: 71808
 MD5sum: e5e3f7aeb633e88811c9e8b364e48084
 SHA256: 9fccc39734dbf98763750ef73b37a7108ebb13f38d7b43402ee29af0ab4a046a
-Section: Tweaks
-Description: 录个音吧
-Name: QuickVox
-
-Package: com.quickvox.tweak
-Version: 1.1
-Architecture: iphoneos-arm64e
-Maintainer: 半生年华
-Filename: debs/com.quickvox.tweak_1.1_iphoneos-arm64e.deb
-Size: 62240
-MD5sum: e9e055baa7843909ea10e7048bc3bf39
-SHA256: 4c5d2681e4b7c10a1c8912628503a4b4d30034070fec795a633ac4c86f9e8c63
 Section: Tweaks
 Description: 录个音吧
 Name: QuickVox

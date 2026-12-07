@@ -3,14 +3,14 @@ Label: 一切从简
 Suite: stable
 Version: 1.0
 Codename: myrepo
-Architectures: iphoneos-arm64 iphoneos-arm64e
+Architectures: iphoneos-arm64
 Components: main
 Description: 纯自用Dopamine越狱源，随缘更新
 MD5Sum:
- 8536c8ccf9241d349d8d566c361f90f0 15521 Packages
- 4b0e83269bc322b5ccdce53a5f06dbf8 5387 Packages.gz
- 32bb4700fdd31f221533a69e67fc19c4 4984 Packages.bz2
+ 14a83b3353f501ea9e94c8db5f94828a 13288 Packages
+ d4caf6e2c0c9b06f92e38c14be85c0e1 4868 Packages.gz
+ ac0f86869c9850fda292d214b5a28c55 4516 Packages.bz2
 SHA256:
- 0d5ac62b98fe364856c433650e2d4f76edd2c383e0fc6210864ce9521ca532df 15521 Packages
- 15cdc909339335cfa500bd9371e5d5171c401af451fe929283b2fb8f8640a7b3 5387 Packages.gz
- 49391a6bf75771f1d07e06712b36ea3a0f3d91a2f77dbefe2105ff2a626e4139 4984 Packages.bz2
+ f1edf01e91feca9ea1bddcba41f61add426ebd69ef4a57bca51d77e75edda177 13288 Packages
+ 5eb90c938a679026bcbec457a8427dd66818cd9eccd3734d8355094e329c7952 4868 Packages.gz
+ e08e2e862ba1e1fb66f569b91a490a8d793d532b005e851f1f7b836101975463 4516 Packages.bz2
