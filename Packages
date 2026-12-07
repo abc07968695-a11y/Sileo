@@ -188,17 +188,6 @@ Section: Tweaks
 Description: 满血120HZ，qq172942805
 Name: MotionX
 
-Package: com.bansheng.qun
-Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: 半生年华
-Filename: debs/com.bansheng.qun_1.0_iphoneos-arm64.deb
-Size: 1000
-Section: Tweaks
-Description: 交流群号：1106363887
-Name: 加入交流群
-SileoDepiction: https://abc07968695-a11y.github.io/Sileo/depictions/com.bansheng.qun.json
-
 Package: com.HalfLifetime.tongz
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -244,7 +233,7 @@ Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: 半生年华
 Filename: debs/com.local.OrientationLockIsland_1.0_iphoneos-arm64.deb
-Size: 11550
+Size: 11500
 Section: Tweaks
 Description: 锁定方向上岛
 Name: 锁定方向上岛
